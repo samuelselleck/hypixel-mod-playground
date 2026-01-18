@@ -1,0 +1,35 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Redstone_Input_Block.name",
+    "Description": "items.Redstone_Input_Block.description"
+  },
+  "Id": "Redstone_Input_Block",
+  "MaxStack": 64,
+  "Icon": "Icons/ItemsGenerated/Redstone_Input_Block.png",
+  "Categories": [
+    "Blocks.Functional"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Redstone",
+    "Flags": {},
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Redstone_Input_Block"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "Textures": [
+      {
+        "All": "BlockTextures/Redstone_Input_Block.png"
+      }
+    ],
+    "ParticleColor": "#8B4513",
+    "BlockSoundSetId": "Stone",
+    "BlockBreakingDecalId": "Breaking_Decals_Rock"
+  }
+}

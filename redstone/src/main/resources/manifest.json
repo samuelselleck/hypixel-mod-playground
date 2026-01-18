@@ -1,0 +1,17 @@
+{
+    "Group": "Redstone",
+    "Name": "Redstone",
+    "Version": "1.0.0",
+    "Description": "A redstone-like wiring system for Hytale",
+    "Authors": [
+        {
+            "Name": "samuelselleck"
+        }
+    ],
+    "Main": "com.example.redstone.RedstoneMod",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "IncludesAssetPack": true
+}

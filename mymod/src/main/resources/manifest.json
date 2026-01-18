@@ -1,0 +1,22 @@
+{
+    "Group": "MyMod",
+    "Name": "MyMod",
+    "Version": "1.0.0",
+    "Description": "My first Hytale mod",
+    "Authors": [
+        {
+            "Name": "Samuel Selleck"
+        }
+    ],
+    "Website": "",
+    "ServerVersion": "*",
+    "Dependencies": {
+        
+    },
+    "OptionalDependencies": {
+        
+    },
+    "DisabledByDefault": false,
+    "Main": "com.example.mymod.MyMod",
+    "IncludesAssetPack": false
+}
