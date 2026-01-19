@@ -1,3 +1,9 @@
+# Extracted/decompiled game resources (not our mods)
+assets_extracted/
+decompiled/
+guides/
+mymod/
+
 # Server runtime files
 Assets.zip
 /Server/

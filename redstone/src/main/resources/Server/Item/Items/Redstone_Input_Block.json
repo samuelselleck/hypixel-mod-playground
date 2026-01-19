@@ -16,6 +16,22 @@
     "DrawType": "Cube",
     "Group": "Redstone",
     "Flags": {},
+    "Interactions": {
+      "Use": "Redstone_Input_Use"
+    },
+    "State": {
+      "Id": "InputBlock",
+      "Definitions": {
+        "on": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Redstone_Input_Block_On.png"
+            }
+          ],
+          "ParticleColor": "#FF0000"
+        }
+      }
+    },
     "Gathering": {
       "Breaking": {
         "GatherType": "Rocks",

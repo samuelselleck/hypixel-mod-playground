@@ -1,0 +1,58 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Redstone_Not_Block.name",
+    "Description": "items.Redstone_Not_Block.description"
+  },
+  "Id": "Redstone_Not_Block",
+  "MaxStack": 64,
+  "Icon": "Icons/ItemsGenerated/Redstone_Not_Block.png",
+  "Categories": [
+    "Blocks.Functional"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "CustomModel": "Blocks/Redstone/Not_Block.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Redstone/Not_Block_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "Group": "Redstone",
+    "Flags": {},
+    "TickProcedure": {
+      "Type": "RedstoneNot"
+    },
+    "VariantRotation": "DoublePipe",
+    "PlacementSettings": {
+      "RotationMode": "BlockNormal"
+    },
+    "State": {
+      "Id": "NotBlock",
+      "Definitions": {
+        "on": {
+          "CustomModelTexture": [
+            {
+              "Texture": "Blocks/Redstone/Not_Block_Texture_On.png",
+              "Weight": 1
+            }
+          ],
+          "ParticleColor": "#FF0000"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Redstone_Not_Block"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#4A4A4A",
+    "BlockSoundSetId": "Stone",
+    "BlockBreakingDecalId": "Breaking_Decals_Rock"
+  }
+}

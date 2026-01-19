@@ -1,0 +1,48 @@
+{
+  "TranslationProperties": {
+    "Name": "items.Redstone_Wire_Block.name",
+    "Description": "items.Redstone_Wire_Block.description"
+  },
+  "Id": "Redstone_Wire_Block",
+  "MaxStack": 64,
+  "Icon": "Icons/ItemsGenerated/Redstone_Wire_Block.png",
+  "Categories": [
+    "Blocks.Functional"
+  ],
+  "PlayerAnimationsId": "Block",
+  "Set": "Stone",
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Cube",
+    "Group": "Redstone",
+    "Flags": {},
+    "State": {
+      "Id": "WireBlock",
+      "Definitions": {
+        "on": {
+          "Textures": [
+            {
+              "All": "BlockTextures/Redstone_Wire_Block_On.png"
+            }
+          ],
+          "ParticleColor": "#FF0000"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Rocks",
+        "ItemId": "Redstone_Wire_Block"
+      }
+    },
+    "BlockParticleSetId": "Stone",
+    "Textures": [
+      {
+        "All": "BlockTextures/Redstone_Wire_Block.png"
+      }
+    ],
+    "ParticleColor": "#4A4A4A",
+    "BlockSoundSetId": "Stone",
+    "BlockBreakingDecalId": "Breaking_Decals_Rock"
+  }
+}

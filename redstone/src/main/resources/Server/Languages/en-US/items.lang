@@ -1,2 +1,6 @@
 Redstone_Input_Block.name = Input Block
 Redstone_Input_Block.description = A redstone input block. Right-click to toggle.
+Redstone_Wire_Block.name = Wire Block
+Redstone_Wire_Block.description = Transmits redstone signals to adjacent blocks.
+Redstone_Not_Block.name = NOT Gate
+Redstone_Not_Block.description = Inverts redstone signals. Input on back, output on front.
