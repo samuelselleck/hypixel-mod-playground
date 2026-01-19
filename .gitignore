@@ -1,8 +1,10 @@
-# Extracted/decompiled game resources (not our mods)
+# Extracted/decompiled game resources
 assets_extracted/
 decompiled/
 guides/
-mymod/
+
+# Claude files
+.claude/
 
 # Server runtime files
 Assets.zip

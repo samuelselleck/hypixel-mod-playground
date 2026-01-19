@@ -1,5 +1,8 @@
 # Hytale Server Modding Setup (Mac)
 
+> **WARNING: This is a vibecoded project.**
+> Built rapidly with AI assistance. Expect rough edges, incomplete features, and code that works but isn't pretty. Use at your own risk.
+
 ## Directory Structure
 
 ```
@@ -9,13 +12,48 @@ hytale_modding/
 │   ├── HytaleServer.jar
 │   ├── HytaleServer.aot   # AOT cache for faster startup
 │   └── mods/              # Deploy plugins here
-└── mymod/              # Your plugin project
+├── redstone/           # Redstone mod - wires, NOT gates, input blocks
+└── mymod/              # Template plugin project
+```
+
+## Mods
+
+### Redstone Mod (`redstone/`)
+
+A functional redstone system with:
+
+- **Redstone Wire** - Connects components, propagates power
+- **Input Block** - Toggle switch (right-click to turn on/off)
+- **NOT Gate** - Inverts signal (outputs ON when input is OFF)
+
+Features:
+- Directional NOT gates with 6-way placement (DoublePipe rotation)
+- Network-based power propagation with proper isolation
+- Custom 3D models and textures
+
+```bash
+cd redstone
+./gradlew deploy    # Build and deploy to Server/mods/
 ```
 
 ## Quick Start
 
 ```bash
-cd mymod
+# Build all mods and run server
+./run.sh
+```
+
+This script builds all mods and starts the server using the Hytale installation at:
+```
+~/Library/Application Support/Hytale/install/release/package/game/latest/
+```
+
+**Requirement:** You need Hytale installed via the official launcher.
+
+### Individual Mod Commands
+
+```bash
+# From any mod directory (redstone/, mymod/, etc.)
 
 # Build plugin
 ./gradlew build
@@ -56,7 +94,9 @@ Follow the URL and enter the code. Then for persistence:
 
 ## Plugin Development
 
-### Project Structure (mymod/)
+See `mymod/` for a basic template, or `redstone/` for a complete example with custom blocks, interactions, and tick procedures.
+
+### Project Structure
 
 ```
 mymod/
